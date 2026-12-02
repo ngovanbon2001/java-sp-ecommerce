@@ -1,4 +1,4 @@
-package ecomerce.dto.product;
+package chinese_learning_app.dto.product;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.databind.PropertyNamingStrategies;

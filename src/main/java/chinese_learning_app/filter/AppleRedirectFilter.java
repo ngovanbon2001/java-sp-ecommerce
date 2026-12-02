@@ -1,4 +1,4 @@
-package ecomerce.filter;
+package chinese_learning_app.filter;
 
 import jakarta.servlet.*;
 import jakarta.servlet.http.HttpServletRequest;

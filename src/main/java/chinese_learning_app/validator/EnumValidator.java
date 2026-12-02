@@ -1,4 +1,4 @@
-package ecomerce.validator;
+package chinese_learning_app.validator;
 
 import jakarta.validation.ConstraintValidator;
 import jakarta.validation.ConstraintValidatorContext;

@@ -1,4 +1,4 @@
-package ecomerce.configuration;
+package chinese_learning_app.configuration;
 
 import com.google.common.cache.CacheBuilder;
 import org.springframework.cache.Cache;

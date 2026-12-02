@@ -1,7 +1,7 @@
-package ecomerce.dto.product;
+package chinese_learning_app.dto.product;
 
-import ecomerce.entity.Product;
-import ecomerce.request.product.FilterRequest;
+import chinese_learning_app.entity.Product;
+import chinese_learning_app.request.product.FilterRequest;
 import jakarta.persistence.criteria.Predicate;
 import org.springframework.data.jpa.domain.Specification;
 

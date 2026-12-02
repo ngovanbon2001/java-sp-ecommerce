@@ -1,4 +1,4 @@
-package ecomerce.exception;
+package chinese_learning_app.exception;
 
 public class BizException extends Exception {
     /**

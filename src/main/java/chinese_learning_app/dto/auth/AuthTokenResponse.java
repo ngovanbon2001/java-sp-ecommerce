@@ -1,4 +1,4 @@
-package ecomerce.dto.auth;
+package chinese_learning_app.dto.auth;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

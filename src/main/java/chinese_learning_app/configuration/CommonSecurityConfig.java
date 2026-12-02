@@ -1,9 +1,9 @@
-package ecomerce.configuration;
+package chinese_learning_app.configuration;
 
-import ecomerce.configuration.security.JwtAuthenticationTokenFilter;
-import ecomerce.configuration.security.RestAuthenticationEntryPoint;
-import ecomerce.filter.AppleRedirectFilter;
-import ecomerce.filter.LoggingFilter;
+import chinese_learning_app.configuration.security.JwtAuthenticationTokenFilter;
+import chinese_learning_app.configuration.security.RestAuthenticationEntryPoint;
+import chinese_learning_app.filter.AppleRedirectFilter;
+import chinese_learning_app.filter.LoggingFilter;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;

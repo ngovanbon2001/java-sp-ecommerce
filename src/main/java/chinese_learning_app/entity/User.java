@@ -1,83 +1,78 @@
-package ecomerce.entity;
+package chinese_learning_app.entity;
 
-import ecomerce.common.Const;
-import io.hypersistence.utils.hibernate.type.json.JsonBinaryType;
 import jakarta.persistence.*;
-import jakarta.validation.constraints.Size;
-import lombok.Data;
-import lombok.Getter;
-import lombok.Setter;
-import org.hibernate.annotations.ColumnDefault;
+import lombok.*;
 import org.hibernate.annotations.DynamicInsert;
-import org.hibernate.annotations.JdbcTypeCode;
-import org.hibernate.annotations.Type;
-import org.hibernate.type.SqlTypes;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
-import java.time.ZonedDateTime;
-import java.util.ArrayList;
-import java.util.List;
 
-@Getter
-@Setter
 @Entity
-@Data
 @Table(name = "users")
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 @DynamicInsert
 public class User {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    private String username;
+    @Column(name = "full_name", nullable = false, length = 150)
+    private String fullName;
 
-    private String phone;
-
-    private String permission;
-
-    private String active;
-
+    @Column(name = "email", nullable = false, unique = true, length = 190)
     private String email;
 
-    @Column(name = "email_verified_at")
-    private LocalDateTime emailVerifiedAt;
+    @Column(name = "phone", unique = true, length = 20)
+    private String phone;
 
-    private String password;
+    @Column(name = "password_hash", nullable = false, length = 255)
+    private String passwordHash;
 
-    @Column(name = "remember_token")
-    private String rememberToken;
+    @Enumerated(EnumType.STRING)
+    @Column(name = "role", nullable = false, length = 20)
+    @Builder.Default
+    private Role role = Role.STUDENT;
 
-    @Column(name = "created_at")
+    @Column(name = "avatar_url", length = 255)
+    private String avatarUrl;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "status", nullable = false, length = 20)
+    @Builder.Default
+    private Status status = Status.ACTIVE;
+
+    @Column(name = "created_at", nullable = false, updatable = false)
     private LocalDateTime createdAt;
 
-    @Column(name = "updated_at")
+    @Column(name = "updated_at", nullable = false)
     private LocalDateTime updatedAt;
 
-    @Column(columnDefinition = "longtext")
-    private String address;
+    @PrePersist
+    protected void onCreate() {
+        LocalDateTime now = LocalDateTime.now();
+        this.createdAt = now;
+        this.updatedAt = now;
+        if (this.role == null) {
+            this.role = Role.STUDENT;
+        }
+        if (this.status == null) {
+            this.status = Status.ACTIVE;
+        }
+    }
 
-    private LocalDate birthday;
+    @PreUpdate
+    protected void onUpdate() {
+        this.updatedAt = LocalDateTime.now();
+    }
 
-    @Column(name = "citizen_number")
-    private String citizenNumber;
+    public enum Role {
+        ADMIN, TEACHER, STUDENT
+    }
 
-    private LocalDateTime created;
-
-    private String fullname;
-
-    private String gender;
-
-    @Column(name = "phone_number")
-    private String phoneNumber;
-
-    @Column(name = "read_all_warnings_at")
-    private LocalDateTime readAllWarningsAt;
-
-    private Integer status;
-
-    private Integer verified;
-
-    @Column(name = "ward_code")
-    private String wardCode;
+    public enum Status {
+        ACTIVE, INACTIVE, BANNED
+    }
 }

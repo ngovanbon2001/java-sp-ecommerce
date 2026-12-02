@@ -1,8 +1,8 @@
-package ecomerce.mapper;
+package chinese_learning_app.mapper;
 
-import ecomerce.dto.product.ProductDetail;
-import ecomerce.entity.Product;
-import ecomerce.request.product.CreateRequest;
+import chinese_learning_app.dto.product.ProductDetail;
+import chinese_learning_app.entity.Product;
+import chinese_learning_app.request.product.CreateRequest;
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingTarget;
 import org.mapstruct.factory.Mappers;

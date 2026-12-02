@@ -1,14 +1,14 @@
-package ecomerce.controller;
+package chinese_learning_app.controller;
 
-import ecomerce.common.BaseResponse;
-import ecomerce.dto.auth.AuthTokenResponse;
-import ecomerce.dto.auth.ForgotPasswordRequest;
-import ecomerce.dto.auth.LoginRequest;
-import ecomerce.dto.auth.RefreshTokenRequest;
-import ecomerce.dto.auth.RegisterRequest;
-import ecomerce.dto.auth.ResetPasswordRequest;
-import ecomerce.exception.BizException;
-import ecomerce.service.AuthService;
+import chinese_learning_app.common.BaseResponse;
+import chinese_learning_app.dto.auth.AuthTokenResponse;
+import chinese_learning_app.dto.auth.ForgotPasswordRequest;
+import chinese_learning_app.dto.auth.LoginRequest;
+import chinese_learning_app.dto.auth.RefreshTokenRequest;
+import chinese_learning_app.dto.auth.RegisterRequest;
+import chinese_learning_app.dto.auth.ResetPasswordRequest;
+import chinese_learning_app.exception.BizException;
+import chinese_learning_app.service.AuthService;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;

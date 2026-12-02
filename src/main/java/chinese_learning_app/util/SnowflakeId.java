@@ -1,4 +1,4 @@
-package ecomerce.util;
+package chinese_learning_app.util;
 
 
 import java.net.InetAddress;

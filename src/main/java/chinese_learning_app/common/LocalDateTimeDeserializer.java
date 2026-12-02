@@ -1,9 +1,9 @@
-package ecomerce.common;
+package chinese_learning_app.common;
 
 import com.fasterxml.jackson.core.JsonParser;
 import com.fasterxml.jackson.databind.DeserializationContext;
 import com.fasterxml.jackson.databind.JsonDeserializer;
-import ecomerce.util.DateTimeUtils;
+import chinese_learning_app.util.DateTimeUtils;
 
 import java.io.IOException;
 import java.time.LocalDateTime;

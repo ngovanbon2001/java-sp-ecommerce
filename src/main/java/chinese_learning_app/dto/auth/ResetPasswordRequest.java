@@ -1,4 +1,4 @@
-package ecomerce.dto.auth;
+package chinese_learning_app.dto.auth;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

@@ -1,7 +1,7 @@
-package ecomerce.util;
+package chinese_learning_app.util;
 
 
-import ecomerce.common.Const;
+import chinese_learning_app.common.Const;
 import lombok.extern.slf4j.Slf4j;
 
 import java.text.DateFormat;

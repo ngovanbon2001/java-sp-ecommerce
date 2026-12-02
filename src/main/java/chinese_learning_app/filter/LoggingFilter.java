@@ -1,9 +1,9 @@
-package ecomerce.filter;
+package chinese_learning_app.filter;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import ecomerce.configuration.security.RequestScope;
-import ecomerce.util.BeanUtils;
-import ecomerce.util.DateTimeUtils;
+import chinese_learning_app.configuration.security.RequestScope;
+import chinese_learning_app.util.BeanUtils;
+import chinese_learning_app.util.DateTimeUtils;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

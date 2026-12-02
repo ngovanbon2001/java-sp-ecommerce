@@ -1,18 +1,14 @@
-package ecomerce.controller;
+package chinese_learning_app.controller;
 
-import ecomerce.common.BasePagingResponse;
-import ecomerce.common.BaseResponse;
-import ecomerce.dto.department.DepartmentDetail;
-import ecomerce.dto.department.DepartmentDto;
-import ecomerce.dto.product.ProductDetail;
-import ecomerce.exception.BizException;
-import ecomerce.request.product.CreateRequest;
-import ecomerce.request.product.FilterRequest;
-import ecomerce.service.ProductService;
+import chinese_learning_app.common.BasePagingResponse;
+import chinese_learning_app.common.BaseResponse;
+import chinese_learning_app.dto.product.ProductDetail;
+import chinese_learning_app.exception.BizException;
+import chinese_learning_app.request.product.CreateRequest;
+import chinese_learning_app.request.product.FilterRequest;
+import chinese_learning_app.service.ProductService;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.data.web.PageableDefault;

@@ -1,4 +1,4 @@
-package ecomerce.request.product;
+package chinese_learning_app.request.product;
 
 import jakarta.validation.constraints.Size;
 import lombok.Data;

@@ -1,6 +1,6 @@
-package ecomerce.bo;
+package chinese_learning_app.bo;
 
-import ecomerce.entity.User;
+import chinese_learning_app.entity.User;
 import lombok.Builder;
 import lombok.Getter;
 import org.springframework.security.core.GrantedAuthority;
@@ -20,19 +20,19 @@ public class AdminUserDetails implements UserDetails {
         this.user = user;
     }
 
- 
+
     @Override
     public Collection<? extends GrantedAuthority> getAuthorities() {
-        return List.of(new SimpleGrantedAuthority(user.getPermission()));
+        return List.of(new SimpleGrantedAuthority(user.getRole().name()));
     }
 
     @Override
     public String getPassword() {
-        return user.getPassword();
+        return user.getPasswordHash();
     }
 
     @Override
     public String getUsername() {
-        return user.getUsername();
+        return user.getEmail();
     }
 }

@@ -1,4 +1,4 @@
-package ecomerce.mapper;
+package chinese_learning_app.mapper;
 
 import java.util.List;
 

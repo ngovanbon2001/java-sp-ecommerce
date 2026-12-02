@@ -1,41 +1,33 @@
-package ecomerce.controller;
+package chinese_learning_app.controller;
 
-import ecomerce.common.BaseResponse;
-import ecomerce.common.Const;
-import ecomerce.dto.user.JwtTokenResponse;
-import ecomerce.exception.BizException;
-import ecomerce.request.user.UserLoginRequest;
-import ecomerce.service.UserService;
+import chinese_learning_app.common.BaseResponse;
+import chinese_learning_app.common.Const;
+import chinese_learning_app.dto.user.JwtTokenResponse;
+import chinese_learning_app.dto.user.RegisterUserResponse;
+import chinese_learning_app.exception.BizException;
+import chinese_learning_app.request.user.RegisterRequest;
+import chinese_learning_app.request.user.UserLoginRequest;
+import chinese_learning_app.service.UserService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
 
-import java.io.UnsupportedEncodingException;
-import java.net.URLDecoder;
-import java.nio.charset.StandardCharsets;
-import java.util.*;
-import java.util.stream.Collectors;
-
 @RestController
 @RequestMapping("/api/v1/user")
 @Tag(name = "User", description = "user")
 public class UserController {
-    // private final VneidService vneidService;
-    // @Value("${jwt.tokenHeader}")
-    // private String tokenHeader;
-
      private final UserService userService;
 
      public UserController(UserService userService) {
          this.userService = userService;
      }
 
-    // @PostMapping("register")
-    // @Operation(summary = "Đăng kí", description = "Dành cho người dùng thường", tags = {"user"})
-    // public BaseResponse<RegisterUserResponse> register(@Valid @RequestBody CreateUserDto createUserDto) throws BizException {
-    //     return BaseResponse.success(userService.register(createUserDto));
-    // }
+     @PostMapping("register")
+     @Operation(summary = "Đăng kí", description = "Dành cho người dùng thường", tags = {"user"})
+     public BaseResponse<RegisterUserResponse> register(@Valid @RequestBody RegisterRequest registerRequest) throws BizException {
+         return BaseResponse.success(userService.register(registerRequest));
+     }
 
      @PostMapping("/login")
      @Operation(summary = "Đăng nhập", description = "Dành cho người dùng thường", tags = {"user"})

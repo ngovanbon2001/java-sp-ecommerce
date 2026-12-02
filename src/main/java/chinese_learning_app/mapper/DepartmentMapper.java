@@ -1,8 +1,8 @@
-package ecomerce.mapper;
+package chinese_learning_app.mapper;
 
 
-import ecomerce.dto.department.DepartmentDto;
-import ecomerce.entity.Department;
+import chinese_learning_app.dto.department.DepartmentDto;
+import chinese_learning_app.entity.Department;
 import org.mapstruct.Mapper;
 import org.mapstruct.factory.Mappers;
 

@@ -1,10 +1,10 @@
-package ecomerce.controller;
+package chinese_learning_app.controller;
 
-import ecomerce.common.BasePagingResponse;
-import ecomerce.common.BaseResponse;
-import ecomerce.dto.department.*;
-import ecomerce.exception.BizException;
-import ecomerce.service.DepartmentService;
+import chinese_learning_app.common.BasePagingResponse;
+import chinese_learning_app.common.BaseResponse;
+import chinese_learning_app.dto.department.*;
+import chinese_learning_app.exception.BizException;
+import chinese_learning_app.service.DepartmentService;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.data.domain.Pageable;

@@ -1,16 +1,13 @@
-package ecomerce.service;
+package chinese_learning_app.service;
 
-import ecomerce.dto.department.CreationDepartmentResult;
-import ecomerce.dto.department.DepartmentDto;
-import ecomerce.dto.product.ProductDetail;
-import ecomerce.dto.product.ProductSpecification;
-import ecomerce.entity.Department;
-import ecomerce.entity.Product;
-import ecomerce.exception.BizException;
-import ecomerce.mapper.ProductMapper;
-import ecomerce.repository.ProductRepository;
-import ecomerce.request.product.CreateRequest;
-import ecomerce.request.product.FilterRequest;
+import chinese_learning_app.dto.product.ProductDetail;
+import chinese_learning_app.dto.product.ProductSpecification;
+import chinese_learning_app.entity.Product;
+import chinese_learning_app.exception.BizException;
+import chinese_learning_app.mapper.ProductMapper;
+import chinese_learning_app.repository.ProductRepository;
+import chinese_learning_app.request.product.CreateRequest;
+import chinese_learning_app.request.product.FilterRequest;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.domain.Specification;
@@ -64,7 +61,6 @@ public class ProductService {
 
     public ProductDetail update(Long productId, CreateRequest createRequest) throws BizException {
         Product product = this.productRepository.findById(productId).orElseThrow(() -> new BizException("Product không tồn tại"));
-        ;
 
         ProductMapper.INSTANCE.updateEntityFromDto(createRequest, product);
 

@@ -8,11 +8,11 @@
 		<version>3.5.3</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>ihanoi</groupId>
-	<artifactId>ihanoi-backend</artifactId>
+	<groupId>chinese-learning</groupId>
+	<artifactId>chinese-learning-api</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>ihanoi-backend</name>
-	<description>Backend for ihanoi app</description>
+	<name>chinese-learning-api</name>
+	<description>Backend for chinese learning app</description>
 	<url/>
 	<licenses>
 		<license/>

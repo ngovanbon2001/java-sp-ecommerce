@@ -1,4 +1,4 @@
-package ecomerce.dto.user;
+package chinese_learning_app.dto.user;
 
 import lombok.*;
 

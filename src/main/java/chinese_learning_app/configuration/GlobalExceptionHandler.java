@@ -1,9 +1,9 @@
-package ecomerce.configuration;
+package chinese_learning_app.configuration;
 
 import com.fasterxml.jackson.databind.exc.InvalidFormatException;
-import ecomerce.common.BaseResponse;
-import ecomerce.common.Const;
-import ecomerce.exception.BizException;
+import chinese_learning_app.common.BaseResponse;
+import chinese_learning_app.common.Const;
+import chinese_learning_app.exception.BizException;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.validation.ConstraintViolation;
 import jakarta.validation.ConstraintViolationException;

@@ -1,4 +1,4 @@
-package ecomerce.request.user;
+package chinese_learning_app.request.user;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;

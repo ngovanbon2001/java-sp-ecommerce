@@ -1,11 +1,11 @@
-package ecomerce.configuration.security;
+package chinese_learning_app.configuration.security;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 
-import ecomerce.common.Const;
-import ecomerce.security.JwtTokenProvider;
-import ecomerce.service.AuthService;
-import ecomerce.util.RequestMatchers;
+import chinese_learning_app.common.Const;
+import chinese_learning_app.security.JwtTokenProvider;
+import chinese_learning_app.service.AuthService;
+import chinese_learning_app.util.RequestMatchers;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

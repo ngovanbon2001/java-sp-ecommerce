@@ -1,22 +1,15 @@
-package ecomerce.service;
+package chinese_learning_app.service;
 
-import ecomerce.dto.department.*;
-import ecomerce.repository.DepartmentRepository;
-import ecomerce.repository.UserRepository;
-import ecomerce.entity.Department;
-import ecomerce.exception.BizException;
+import chinese_learning_app.dto.department.*;
+import chinese_learning_app.repository.DepartmentRepository;
+import chinese_learning_app.repository.UserRepository;
+import chinese_learning_app.entity.Department;
+import chinese_learning_app.exception.BizException;
 import jakarta.validation.Valid;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-import java.util.function.Function;
-import java.util.stream.Collectors;
 
 @Service
 public class DepartmentService {

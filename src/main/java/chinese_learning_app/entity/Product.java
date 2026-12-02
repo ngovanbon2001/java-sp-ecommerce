@@ -1,4 +1,4 @@
-package ecomerce.entity;
+package chinese_learning_app.entity;
 
 import jakarta.persistence.*;
 import jakarta.persistence.Table;

@@ -1,6 +1,6 @@
-package ecomerce.util;
+package chinese_learning_app.util;
 
-import ecomerce.exception.ResourceNotFoundException;
+import chinese_learning_app.exception.ResourceNotFoundException;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.BeansException;
 import org.springframework.context.ApplicationContext;

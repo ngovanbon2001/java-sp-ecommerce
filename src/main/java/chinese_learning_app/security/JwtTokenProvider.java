@@ -1,4 +1,4 @@
-package ecomerce.security;
+package chinese_learning_app.security;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
@@ -8,7 +8,7 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
-import ecomerce.entity.Customer;
+import chinese_learning_app.entity.Customer;
 
 import javax.crypto.SecretKey;
 import java.nio.charset.StandardCharsets;

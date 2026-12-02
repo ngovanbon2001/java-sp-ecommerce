@@ -1,6 +1,6 @@
-package ecomerce.entity;
+package chinese_learning_app.entity;
 
-import ecomerce.common.Const;
+import chinese_learning_app.common.Const;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotNull;
 import lombok.Getter;

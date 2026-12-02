@@ -1,6 +1,6 @@
-package ecomerce.configuration;
+package chinese_learning_app.configuration;
 
-import ecomerce.common.Const;
+import chinese_learning_app.common.Const;
 import org.springframework.core.convert.converter.Converter;
 import org.springframework.stereotype.Component;
 

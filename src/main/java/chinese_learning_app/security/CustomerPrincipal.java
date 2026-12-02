@@ -1,6 +1,6 @@
-package ecomerce.security;
+package chinese_learning_app.security;
 
-import ecomerce.entity.Customer;
+import chinese_learning_app.entity.Customer;
 import lombok.Getter;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;

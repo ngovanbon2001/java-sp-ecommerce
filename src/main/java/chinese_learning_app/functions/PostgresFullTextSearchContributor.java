@@ -1,4 +1,4 @@
-package ecomerce.functions;
+package chinese_learning_app.functions;
 
 import org.hibernate.boot.model.FunctionContributions;
 import org.hibernate.boot.model.FunctionContributor;

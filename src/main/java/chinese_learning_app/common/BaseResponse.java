@@ -1,4 +1,4 @@
-package ecomerce.common;
+package chinese_learning_app.common;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import lombok.AllArgsConstructor;

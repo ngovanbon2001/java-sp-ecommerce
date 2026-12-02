@@ -1,4 +1,4 @@
-package ecomerce.exception;
+package chinese_learning_app.exception;
 
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;

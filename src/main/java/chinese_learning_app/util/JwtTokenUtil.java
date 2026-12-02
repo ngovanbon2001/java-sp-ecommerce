@@ -1,4 +1,4 @@
-package ecomerce.util;
+package chinese_learning_app.util;
 
 import com.auth0.jwt.JWT;
 import com.auth0.jwt.JWTVerifier;

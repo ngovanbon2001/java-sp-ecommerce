@@ -1,6 +1,6 @@
-package ecomerce.repository;
+package chinese_learning_app.repository;
 
-import ecomerce.entity.Customer;
+import chinese_learning_app.entity.Customer;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

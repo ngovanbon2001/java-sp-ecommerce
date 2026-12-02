@@ -1,4 +1,4 @@
-package ecomerce.common;
+package chinese_learning_app.common;
 
 import lombok.Getter;
 import lombok.ToString;

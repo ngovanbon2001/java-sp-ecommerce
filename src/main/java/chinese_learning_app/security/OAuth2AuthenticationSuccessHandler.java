@@ -1,11 +1,11 @@
-package ecomerce.security;
+package chinese_learning_app.security;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 
-import ecomerce.common.BaseResponse;
-import ecomerce.dto.auth.AuthTokenResponse;
-import ecomerce.exception.BizException;
-import ecomerce.service.AuthService;
+import chinese_learning_app.common.BaseResponse;
+import chinese_learning_app.dto.auth.AuthTokenResponse;
+import chinese_learning_app.exception.BizException;
+import chinese_learning_app.service.AuthService;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;

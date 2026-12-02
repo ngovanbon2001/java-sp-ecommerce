@@ -1,9 +1,9 @@
-package ecomerce.dto.department;
+package chinese_learning_app.dto.department;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.databind.PropertyNamingStrategies;
 import com.fasterxml.jackson.databind.annotation.JsonNaming;
-import ecomerce.common.Const;
+import chinese_learning_app.common.Const;
 import jakarta.persistence.EnumType;
 import jakarta.persistence.Enumerated;
 import jakarta.validation.constraints.NotNull;

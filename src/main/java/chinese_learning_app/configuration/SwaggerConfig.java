@@ -1,4 +1,4 @@
-package ecomerce.configuration;
+package chinese_learning_app.configuration;
 
 import io.swagger.v3.oas.annotations.OpenAPIDefinition;
 import io.swagger.v3.oas.annotations.enums.SecuritySchemeType;

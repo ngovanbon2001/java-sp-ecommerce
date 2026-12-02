@@ -1,4 +1,4 @@
-package ecomerce.dto.department;
+package chinese_learning_app.dto.department;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

@@ -1,10 +1,10 @@
-package ecomerce.configuration;
+package chinese_learning_app.configuration;
 
-import ecomerce.common.Const;
-import ecomerce.configuration.security.JwtAuthenticationTokenFilter;
-import ecomerce.filter.AppleRedirectFilter;
-import ecomerce.filter.LoggingFilter;
-import ecomerce.security.OAuth2AuthenticationSuccessHandler;
+import chinese_learning_app.common.Const;
+import chinese_learning_app.configuration.security.JwtAuthenticationTokenFilter;
+import chinese_learning_app.filter.AppleRedirectFilter;
+import chinese_learning_app.filter.LoggingFilter;
+import chinese_learning_app.security.OAuth2AuthenticationSuccessHandler;
 import lombok.AllArgsConstructor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

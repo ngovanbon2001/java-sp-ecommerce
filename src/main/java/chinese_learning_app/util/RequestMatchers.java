@@ -1,4 +1,4 @@
-package ecomerce.util;
+package chinese_learning_app.util;
 
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.http.HttpMethod;

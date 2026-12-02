@@ -1,4 +1,4 @@
-package ecomerce;
+package chinese_learning_app;
 
 import org.bouncycastle.jce.provider.BouncyCastleProvider;
 import org.springframework.boot.SpringApplication;
@@ -9,11 +9,11 @@ import java.security.Security;
 
 @EnableScheduling
 @SpringBootApplication
-public class IhanoiBackendApplication {
+public class IChineseBackendApplication {
 
 	public static void main(String[] args) {
 		Security.addProvider(new BouncyCastleProvider());
-		SpringApplication.run(IhanoiBackendApplication.class, args);
+		SpringApplication.run(IChineseBackendApplication.class, args);
 	}
 
 }

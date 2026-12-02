@@ -1,4 +1,4 @@
-package ecomerce.configuration.security;
+package chinese_learning_app.configuration.security;
 
 import com.fasterxml.jackson.databind.PropertyNamingStrategies;
 import com.fasterxml.jackson.databind.annotation.JsonNaming;

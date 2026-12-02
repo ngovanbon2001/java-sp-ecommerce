@@ -1,4 +1,4 @@
-package ecomerce.util;
+package chinese_learning_app.util;
 
 import org.owasp.html.HtmlPolicyBuilder;
 import org.owasp.html.PolicyFactory;

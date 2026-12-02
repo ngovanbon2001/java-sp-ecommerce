@@ -1,4 +1,4 @@
-package ecomerce.configuration.security;
+package chinese_learning_app.configuration.security;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;

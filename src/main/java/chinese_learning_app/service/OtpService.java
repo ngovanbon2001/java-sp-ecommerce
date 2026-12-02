@@ -1,6 +1,6 @@
-package ecomerce.service;
+package chinese_learning_app.service;
 
-import ecomerce.exception.BizException;
+import chinese_learning_app.exception.BizException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.data.redis.core.StringRedisTemplate;
